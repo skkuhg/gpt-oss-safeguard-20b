@@ -1,0 +1,5 @@
+transformers>=4.57.0
+torch>=2.0.0
+huggingface-hub>=0.34.0
+jupyter>=1.0.0
+notebook>=7.0.0
